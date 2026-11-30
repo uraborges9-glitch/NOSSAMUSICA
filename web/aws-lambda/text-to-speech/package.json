@@ -1,0 +1,9 @@
+{
+  "name": "text-to-speech",
+  "version": "1.0.0",
+  "description": "AWS Lambda function for text-to-speech",
+  "main": "index.js",
+  "dependencies": {
+    "@rocketnew/llm-sdk": "1.2.1"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "suno-proxy",
+  "version": "1.0.0",
+  "description": "AWS Lambda proxy for Suno music generation API",
+  "main": "index.js",
+  "dependencies": {
+    "@rocketnew/llm-sdk": "1.2.1"
+  }
+}
